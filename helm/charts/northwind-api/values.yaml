@@ -1,0 +1,10 @@
+replicaCount: 2
+
+image:
+  repository: northwind/api
+  tag: latest
+  pullPolicy: IfNotPresent
+
+resources:
+  limits: { cpu: 500m, memory: 512Mi }
+  requests: { cpu: 100m, memory: 256Mi }
